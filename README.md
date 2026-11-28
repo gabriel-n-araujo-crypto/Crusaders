@@ -1,4 +1,4 @@
-# 🔧 Sistema de Agendamentopara Oficina Mecânica
+# 🔧 Sistema de Agendamento para Oficina Mecânica
 
 ## 📌 Sobre o Projeto
 
